@@ -1,57 +1,24 @@
 # Charudatta Korde — Portfolio
 
-Research, engineering and teaching portfolio of [Charudatta Korde](https://github.com/charudatta10)
-— resource-efficient AI, FPGA acceleration, cybersecurity and open-source
-software.
+[View the portfolio](https://charudatta10.github.io/portfolio/) ·
+[Download the CV](https://charudatta10.github.io/portfolio/assets/CharudattaKorde.pdf)
 
-**Live:** https://charudatta10.github.io/portfolio/
+I hold a Ph.D. in VLSI and Reconfigurable Computing from the National Institute
+of Technology Goa. My doctoral research explored how to run generative
+adversarial networks efficiently on FPGA-based edge devices. The portfolio
+collects my research papers, teaching experience and software projects.
 
-![Version](https://img.shields.io/github/v/release/charudatta10/portfolio)
+## Maintaining the site
 
-## Highlights
+Edit `index.html` for the biography, education timeline, publications, and
+project links. The downloadable CV is `assets/CharudattaKorde.pdf`. To preview
+locally, run `python -m http.server 8000` and open `http://localhost:8000/`.
+There is no frontend build step.
 
-- **Single-file site** — the entire portfolio lives in one self-contained
-  `index.html` (inline CSS + JS, no build step).
-- **Research** — hardware-optimised GAN architectures for FPGA-based edge
-  devices; all nine publications verified against ORCID and Crossref.
-- **Projects** — every card links to its exact repository or live site, no
-  generic "view profile" links.
-- **Design** — hand-crafted SVG/CSS diagrams, dark/light themes, scroll
-  reveals, responsive, accessibility-friendly.
+On pushes to `main`, `.github/workflows/pages.yml` publishes `index.html`,
+`assets/`, `robots.txt` and `sitemap.xml` to GitHub Pages. The older MkDocs
+portfolio remains in [`_archive/personal-portfolio/`](_archive/personal-portfolio/)
+for reference and is excluded from publication.
 
-## Structure
-
-```
-.
-├── index.html                  # The entire site (markup + CSS + JS)
-├── assets/
-│   ├── images/svg/favicon.svg
-│   └── CharudattaKorde.pdf     # CV
-├── sitemap.xml
-├── robots.txt
-└── .github/workflows/pages.yml # Deploys the repo root to GitHub Pages
-```
-
-## Development
-
-Serve locally:
-
-```sh
-python -m http.server 8000
-```
-
-## Deployment
-
-Pushing to `main` triggers the `pages.yml` workflow, which publishes the repo
-root to GitHub Pages.
-
-## Merged repos
-
-- **`personal-portfolio`** (MkDocs Material variant) was merged into this repo
-  on 23 Sep 2026. Its content lives under [`_archive/personal-portfolio/`](_archive/personal-portfolio/),
-  history preserved via `git subtree add --squash`.
-
-## License
-
-The site content and design are © Charudatta Korde. Third-party trademarks
-(IEEE, AMD Kintex, etc.) belong to their respective owners.
+Site content and design © Charudatta Korde. Third-party trademarks belong to
+their respective owners.
