@@ -8,6 +8,20 @@ of Technology Goa. My doctoral research explored how to run generative
 adversarial networks efficiently on FPGA-based edge devices. The portfolio
 collects my research papers, teaching experience and software projects.
 
+## Explore the portfolio
+
+| Interest | Start here |
+| --- | --- |
+| FPGA and edge AI | [Research overview](https://charudatta10.github.io/portfolio/#research) and [publications](https://charudatta10.github.io/portfolio/#publications) |
+| Software | [Project gallery](https://charudatta10.github.io/portfolio/#projects) and [AEDA sample report](https://charudatta10.github.io/AEDA/report.html) |
+| Academic background | [Education and teaching](https://charudatta10.github.io/portfolio/#about) and [contact details](https://charudatta10.github.io/portfolio/#contact) |
+
+## Selected work
+
+- [MFDFA-enhanced GAN](https://doi.org/10.1109/ACCESS.2026.3677066) — hardware design for synthetic image generation, *IEEE Access* (2026).
+- [Evolutionary GAN with wavelet-based discrimination](https://doi.org/10.1109/ACCESS.2025.3642041) — hardware acceleration for image generation, *IEEE Access* (2025).
+- [Devanagari recognition](https://github.com/charudatta10/devanagari-handwriting-recognizer) — MATLAB preprocessing examples from my undergraduate work.
+
 ## Maintaining the site
 
 Edit `index.html` for the biography, education timeline, publications, and
