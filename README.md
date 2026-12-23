@@ -29,6 +29,8 @@ project links. The downloadable CV is `assets/CharudattaKorde.pdf`. To preview
 locally, run `python -m http.server 8000` and open `http://localhost:8000/`.
 There is no frontend build step.
 
+With Chrome and uv installed, run `uv run --no-project --with playwright==1.66.1 python test_site.py` to check local assets, navigation and layout at 360, 768 and 1440 pixels.
+
 On pushes to `main`, `.github/workflows/pages.yml` publishes `index.html`,
 `assets/`, `robots.txt` and `sitemap.xml` to GitHub Pages. The
 [previous MkDocs portfolio](https://github.com/charudatta10/portfolio/tree/b0379dceb7a981ecb7a01ea68f8f3b07331a926c/_archive/personal-portfolio)
